@@ -14,3 +14,5 @@ Day 2 – Tenant and User Exploration
 - Some user properties and advanced options were restricted by permissions or licensing.
 
 4. Lab Image
+
+<img width="958" height="434" alt="2" src="https://github.com/user-attachments/assets/0dee61de-0bf4-45ea-8b29-cf4d26899ae4" />
