@@ -12,3 +12,5 @@ Day 2 – Tenant and User Exploration
 
 3. Errors I Faced
 - Some user properties and advanced options were restricted by permissions or licensing.
+
+4. Lab Image
