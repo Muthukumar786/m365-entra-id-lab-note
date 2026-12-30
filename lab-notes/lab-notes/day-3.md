@@ -18,3 +18,5 @@ Day 3
 - Practised navigating the correct user settings.
   
 4. Lab Images
+
+<img width="959" height="437" alt="3" src="https://github.com/user-attachments/assets/d0f0742a-be28-48d8-aabd-cd74552a54a6" />
