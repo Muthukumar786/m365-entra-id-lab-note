@@ -18,3 +18,5 @@
 - Learned that certain features require additional licenses or permissions.
 
 4. lab Images:
+
+<img width="958" height="437" alt="1" src="https://github.com/user-attachments/assets/e391d794-1f95-4e98-8e68-3454b62d0450" />
