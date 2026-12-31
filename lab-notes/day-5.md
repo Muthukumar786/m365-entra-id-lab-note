@@ -16,3 +16,5 @@ Day 5
 - Some options were unavailable in the free account.
   
 4. Lab Images
+
+<img width="959" height="436" alt="5" src="https://github.com/user-attachments/assets/e521a61a-cfdf-4637-84a0-a607094391bc" />
