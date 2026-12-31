@@ -14,5 +14,3 @@ Day 14
 - Needed clarification about selecting the correct role.
 - Practised understanding role assignment scenarios.
   
-4. Lab Images
-
