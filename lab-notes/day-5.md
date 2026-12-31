@@ -1,0 +1,18 @@
+Day 5
+
+1. What I Practised
+- Explored authentication settings.
+- Checked MFA-related options.
+- Explored authentication methods.
+- Investigated Self-Service Password Reset settings.
+  
+2. What I Learned
+- Authentication verifies user identity.
+- MFA provides an additional security layer.
+- SSPR helps users reset passwords themselves.
+  
+3. Errors I Faced
+- SSPR showed the current setting as None.
+- Some options were unavailable in the free account.
+  
+4. Lab Images
