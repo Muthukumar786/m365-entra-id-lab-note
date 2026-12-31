@@ -15,3 +15,4 @@ Day 6
 - Some settings required additional licensing or permissions.
   
 4. Lab Images
+
