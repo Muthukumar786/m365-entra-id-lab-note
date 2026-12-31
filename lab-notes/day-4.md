@@ -1,4 +1,4 @@
-Day 4
+Day 4 – Group Management
 
 1. What I Practised
 - Created a security group.
