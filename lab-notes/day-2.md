@@ -1,4 +1,4 @@
-Day 2
+Day 2 – Tenant and User Exploration
 
 1. What I Practised
 - Explored tenant details.
