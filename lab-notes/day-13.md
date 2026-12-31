@@ -16,3 +16,4 @@ Day 13
   
 4. Lab Images
 
+<img width="957" height="417" alt="11" src="https://github.com/user-attachments/assets/c07ad98f-302a-4ec5-ba3c-71aafc20297d" />
