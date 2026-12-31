@@ -1,4 +1,4 @@
-Day 8
+Day 8 – Identity and Access Exploration
 
 1. What I Practised
 - Explored identity management settings.
