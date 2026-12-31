@@ -16,3 +16,5 @@ Day 4
 - Learned how to manage group members.
   
 4. Lab Images
+
+<img width="959" height="434" alt="4" src="https://github.com/user-attachments/assets/c1809d7a-fada-4a77-bf22-25ef61fcd698" />
