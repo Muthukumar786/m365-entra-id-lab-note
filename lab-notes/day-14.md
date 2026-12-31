@@ -16,4 +16,3 @@ Day 14
   
 4. Lab Images
 
-   
