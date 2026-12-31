@@ -16,3 +16,4 @@ Day 6
   
 4. Lab Images
 
+<img width="959" height="418" alt="6" src="https://github.com/user-attachments/assets/08ea4f2b-2d9f-435d-b3d1-cdd7f046dd5a" />
