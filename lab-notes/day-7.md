@@ -1,4 +1,4 @@
-Day 7
+Day 7 – User Properties and Account Management
 
 1. What I Practised
 - Updated user Job Title.
