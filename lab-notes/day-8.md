@@ -12,7 +12,3 @@ Day 8
   
 3. Errors I Faced
 - Some advanced identity management options were unavailable in the free tenant.
-
-4. Lab Images
-
-<img width="959" height="427" alt="8" src="https://github.com/user-attachments/assets/f9c5ff90-7470-4196-9f25-9aeefc36a0bd" />
