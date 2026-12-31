@@ -1,4 +1,4 @@
-Day 3 
+Day 3 – User Management
 
 1. What I Practised
 - Created a new user.
