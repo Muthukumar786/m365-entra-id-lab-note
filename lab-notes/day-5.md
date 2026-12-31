@@ -1,4 +1,4 @@
-Day 5
+Day 5 – Authentication and MFA
 
 1. What I Practised
 - Explored authentication settings.
