@@ -17,3 +17,5 @@ Day 9
 - Advanced risk detection required additional licensing.
 
 4. Lab Images
+
+<img width="959" height="427" alt="8" src="https://github.com/user-attachments/assets/95b2d80a-c494-494f-b2c2-72f552b018af" />
