@@ -1,4 +1,4 @@
-Day 6
+Day 6 – Password Management
 
 1. What I Practised
 - Explored password reset settings.
