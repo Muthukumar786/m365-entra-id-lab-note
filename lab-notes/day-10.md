@@ -16,3 +16,5 @@ Day 10
 - Practised identifying the correct troubleshooting steps.
 
 4. Lab Images
+
+<img width="959" height="435" alt="png" src="https://github.com/user-attachments/assets/bc82380c-6824-4ecd-a868-ef29acff43ca" />
