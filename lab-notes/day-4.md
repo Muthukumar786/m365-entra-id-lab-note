@@ -17,4 +17,5 @@ Day 4
   
 4. Lab Images
 
+<img width="959" height="434" alt="4" src="https://github.com/user-attachments/assets/c95a42ed-498e-469d-911d-c4ea774084c5" />
 
