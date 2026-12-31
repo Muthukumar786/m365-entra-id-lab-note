@@ -1,0 +1,18 @@
+Day 13
+
+1. What I Practised
+- Explored role-based access control.
+- Reviewed role assignment scenarios.
+- Completed RBAC practical questions.
+  
+2. What I Learned
+- RBAC assigns permissions through roles.
+- Role assignments help control administrative access.
+- Least privilege is an important security principle.
+  
+3. Errors I Faced
+- Initially found it difficult to distinguish roles and permissions.
+- Improved understanding through practical scenarios.
+  
+4. Lab Images
+
