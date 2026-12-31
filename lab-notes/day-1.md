@@ -1,4 +1,4 @@
-Day 1
+Day 1 - Microsoft Entra ID Fundamentals
 
 1. what I Practised
 - Explored Microsoft Entra Admin Center.
