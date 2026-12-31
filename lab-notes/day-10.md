@@ -1,4 +1,4 @@
-Day 10
+Day 10 – Entra ID Troubleshooting
 
 1. What I Practised
 - Completed five troubleshooting scenarios.
