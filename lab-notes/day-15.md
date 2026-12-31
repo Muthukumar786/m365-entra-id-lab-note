@@ -20,3 +20,5 @@ Day 15
 - Learned to work within free-account limitations.
   
 4. Lab Images
+
+<img width="959" height="437" alt="12" src="https://github.com/user-attachments/assets/5c898074-05a0-421c-b141-c59bc5eba265" />
