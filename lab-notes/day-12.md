@@ -16,4 +16,4 @@ Day 12
   
 4. Lab Images
 
-   
+<img width="959" height="438" alt="10" src="https://github.com/user-attachments/assets/097e657e-08f8-45e8-9249-0b016395891a" />
