@@ -1,4 +1,4 @@
-Day 16 
+Day 16 – User Lifecycle Management
 
 1. What I Practised
 - Created and managed user accounts.
