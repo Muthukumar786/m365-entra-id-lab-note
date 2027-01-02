@@ -18,3 +18,6 @@ Day 16 – User Lifecycle Management
   
 4. Lab Images
 
+<img width="959" height="423" alt="Group 2" src="https://github.com/user-attachments/assets/37e7e596-e0a5-4caf-a400-59985af383b5" />
+
+<img width="959" height="431" alt="Group 4" src="https://github.com/user-attachments/assets/67612ed8-f3c0-4009-a850-e1204b6e570b" />
